@@ -1,0 +1,132 @@
+<svg width="100%" viewBox="0 0 680 620" role="img" xmlns="http://www.w3.org/2000/svg">
+  <title>Vibhuti Gupta - Profile Card</title>
+  <desc>PM and Business Analyst profile card for Vibhuti Gupta, IIT Patna</desc>
+
+  <style>
+    * { font-family: 'Segoe UI', 'Courier New', monospace; }
+    .label    { font-size: 11px; fill: #8b949e; }
+    .value    { font-size: 12px; fill: #e6edf3; font-weight: 600; }
+    .heading  { font-size: 11px; fill: #38BDF8; font-weight: 700; letter-spacing: 2px; }
+    .name-text{ font-size: 22px; fill: #ffffff; font-weight: 700; }
+    .sub-text { font-size: 12px; fill: #bae6fd; }
+    .skill-lbl{ font-size: 12px; fill: #c9d1d9; }
+    .body-text{ font-size: 11px; fill: #c9d1d9; }
+    .dim-text { font-size: 11px; fill: #8b949e; }
+    .lvl      { font-size: 11px; fill: #38BDF8; font-weight: 700; }
+    .tag-text { font-size: 10px; fill: #8b949e; }
+    .hi-val   { font-size: 12px; fill: #38BDF8; font-weight: 700; }
+  </style>
+
+  <!-- Outer card -->
+  <rect x="20" y="10" width="640" height="600" rx="10" fill="#0d1117" stroke="#0ea5e9" stroke-width="1.5"/>
+
+  <!-- Corner decorations -->
+  <polyline points="20,40 20,10 50,10"   fill="none" stroke="#38BDF8" stroke-width="2.5"/>
+  <polyline points="630,10 660,10 660,40" fill="none" stroke="#38BDF8" stroke-width="2.5"/>
+  <polyline points="20,580 20,610 50,610" fill="none" stroke="#38BDF8" stroke-width="2.5"/>
+  <polyline points="630,610 660,610 660,580" fill="none" stroke="#38BDF8" stroke-width="2.5"/>
+
+  <!-- Header band -->
+  <rect x="20" y="10" width="640" height="68" rx="10" fill="#0369a1"/>
+  <rect x="20" y="58" width="640" height="20" fill="#0369a1"/>
+  <text x="340" y="40"  text-anchor="middle" class="name-text">VIBHUTI GUPTA</text>
+  <text x="340" y="62"  text-anchor="middle" class="sub-text">Product Management  |  Business Analysis  |  IIT Patna  |  B.Tech 2027</text>
+
+  <!-- INFO ROW -->
+  <rect x="36" y="88" width="608" height="56" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+  <text x="56"  y="108" class="label">LOCATION</text>
+  <text x="56"  y="126" class="value">Patna, Bihar, India</text>
+  <line x1="200" y1="92" x2="200" y2="140" stroke="#30363d" stroke-width="1"/>
+  <text x="216" y="108" class="label">INSTITUTE</text>
+  <text x="216" y="126" class="value">IIT Patna  |  GPA 6.9</text>
+  <line x1="368" y1="92" x2="368" y2="140" stroke="#30363d" stroke-width="1"/>
+  <text x="384" y="108" class="label">TARGET ROLES</text>
+  <text x="384" y="126" class="value">PM  |  Business Analyst</text>
+  <line x1="546" y1="92" x2="546" y2="140" stroke="#30363d" stroke-width="1"/>
+  <text x="558" y="108" class="label">STATUS</text>
+  <circle cx="566" cy="122" r="5" fill="#238636"/>
+  <text x="578" y="126" class="value">Open</text>
+
+  <!-- SKILLS panel left -->
+  <rect x="36" y="156" width="292" height="198" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+  <rect x="36" y="156" width="292" height="28" rx="6" fill="#21262d"/>
+  <rect x="36" y="172" width="292" height="12" fill="#21262d"/>
+  <text x="182" y="174" text-anchor="middle" class="heading">SKILL LEVELS</text>
+
+  <text x="52" y="202" class="skill-lbl">Product Strategy</text>
+  <rect x="178" y="192" width="112" height="9" rx="3" fill="#21262d"/>
+  <rect x="178" y="192" width="96" height="9" rx="3" fill="#0ea5e9"/>
+  <text x="297" y="201" class="lvl">LVL 8</text>
+
+  <text x="52" y="228" class="skill-lbl">Data Analysis</text>
+  <rect x="178" y="218" width="112" height="9" rx="3" fill="#21262d"/>
+  <rect x="178" y="218" width="84" height="9" rx="3" fill="#0ea5e9"/>
+  <text x="297" y="227" class="lvl">LVL 7</text>
+
+  <text x="52" y="254" class="skill-lbl">Python / SQL</text>
+  <rect x="178" y="244" width="112" height="9" rx="3" fill="#21262d"/>
+  <rect x="178" y="244" width="72" height="9" rx="3" fill="#38BDF8"/>
+  <text x="297" y="253" class="lvl">LVL 6</text>
+
+  <text x="52" y="280" class="skill-lbl">Market Research</text>
+  <rect x="178" y="270" width="112" height="9" rx="3" fill="#21262d"/>
+  <rect x="178" y="270" width="84" height="9" rx="3" fill="#38BDF8"/>
+  <text x="297" y="279" class="lvl">LVL 7</text>
+
+  <text x="52" y="306" class="skill-lbl">Leadership / Ops</text>
+  <rect x="178" y="296" width="112" height="9" rx="3" fill="#21262d"/>
+  <rect x="178" y="296" width="72" height="9" rx="3" fill="#30363d"/>
+  <text x="297" y="305" class="lvl">LVL 6</text>
+
+  <!-- SPECIAL ABILITIES panel right -->
+  <rect x="344" y="156" width="300" height="198" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+  <rect x="344" y="156" width="300" height="28" rx="6" fill="#21262d"/>
+  <rect x="344" y="172" width="300" height="12" fill="#21262d"/>
+  <text x="494" y="174" text-anchor="middle" class="heading">CORE ABILITIES</text>
+
+  <text x="360" y="202" class="body-text">+ Competitive benchmarking (primary research)</text>
+  <text x="360" y="224" class="body-text">+ User persona development &amp; segmentation</text>
+  <text x="360" y="246" class="body-text">+ PRD writing &amp; product roadmapping</text>
+  <text x="360" y="268" class="body-text">+ Funnel analysis &amp; A/B testing</text>
+  <text x="360" y="290" class="body-text">+ Market sizing &amp; Jobs-to-be-Done</text>
+  <text x="360" y="312" class="body-text">+ Excel dashboards for stakeholders</text>
+  <text x="360" y="334" class="body-text">+ Agile / Scrum / Design Thinking</text>
+
+  <!-- KEY METRICS panel -->
+  <rect x="36" y="366" width="608" height="86" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+  <rect x="36" y="366" width="608" height="28" rx="6" fill="#21262d"/>
+  <rect x="36" y="382" width="608" height="12" fill="#21262d"/>
+  <text x="340" y="384" text-anchor="middle" class="heading">KEY METRICS  (FROM PROJECTS)</text>
+
+  <text x="68"  y="414" text-anchor="middle" class="hi-val">5,000+</text>
+  <text x="68"  y="430" text-anchor="middle" class="dim-text">funding rounds</text>
+  <line x1="136" y1="398" x2="136" y2="444" stroke="#30363d" stroke-width="1"/>
+
+  <text x="204" y="414" text-anchor="middle" class="hi-val">50,000+</text>
+  <text x="204" y="430" text-anchor="middle" class="dim-text">rows analyzed</text>
+  <line x1="272" y1="398" x2="272" y2="444" stroke="#30363d" stroke-width="1"/>
+
+  <text x="340" y="414" text-anchor="middle" class="hi-val">2.5M</text>
+  <text x="340" y="430" text-anchor="middle" class="dim-text">unserved segment</text>
+  <line x1="408" y1="398" x2="408" y2="444" stroke="#30363d" stroke-width="1"/>
+
+  <text x="476" y="414" text-anchor="middle" class="hi-val">15+ SKUs</text>
+  <text x="476" y="430" text-anchor="middle" class="dim-text">benchmarked</text>
+  <line x1="544" y1="398" x2="544" y2="444" stroke="#30363d" stroke-width="1"/>
+
+  <text x="612" y="414" text-anchor="middle" class="hi-val">-40%</text>
+  <text x="612" y="430" text-anchor="middle" class="dim-text">escalations cut</text>
+
+  <!-- LEADERSHIP panel -->
+  <rect x="36" y="464" width="608" height="76" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+  <rect x="36" y="464" width="608" height="28" rx="6" fill="#21262d"/>
+  <rect x="36" y="480" width="608" height="12" fill="#21262d"/>
+  <text x="340" y="482" text-anchor="middle" class="heading">LEADERSHIP</text>
+
+  <text x="52" y="508" font-size="12px" fill="#e6edf3" font-weight="600">Coordinator — Exousia Dance Club, IIT Patna</text>
+  <text x="52" y="526" class="dim-text">20-member team  |  Top 10 Inter-IIT Cultural Meet  |  +30% membership growth  |  Jun 2025 - Present</text>
+
+  <!-- Footer -->
+  <text x="340" y="570" text-anchor="middle" class="tag-text">github.com/Vibhuti1223  |  guptavibhuti2005@gmail.com  |  linkedin.com/in/vibhuti-gupta</text>
+
+</svg>
